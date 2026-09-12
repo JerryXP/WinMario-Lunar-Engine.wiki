@@ -55,7 +55,6 @@ But as for a current Directory of a NMV Chart, look for under "assets/songs/song
 <img width="966" height="709" alt="{50A3E2A2-699B-44E0-B434-CD4FF971EB7C}" src="https://github.com/user-attachments/assets/09b381ca-526e-4190-a94c-3b04bb48eb21" />
 
 ### V-Slice Charts
-
 I don't give a fuck what everyone says "But WM/LXP, there is a built in V-Slice Chart to Psych Chart Converter Inside the Chart Editor" I am still doing this, no matter what.
 
 1. Select "V-Slice Engine Charts"

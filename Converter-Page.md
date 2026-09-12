@@ -11,7 +11,7 @@ As the Warning is correct, This does contain some Inaccuracy.
 ## Chart Converters
 This is where it translates from their own FNF Chart Language to Psych Engine Chart Language.
 As of Right Now, it can only take:
-* Godot Charts ([ANOTHER FNF ENGINE MADE IN GODOT](https://github.com/TheBigB0ss/Another-FNF-Engine-Made-In-Godot))
+* Godot ([ANOTHER FNF ENGINE MADE IN GODOT](https://github.com/TheBigB0ss/Another-FNF-Engine-Made-In-Godot))
 * [Nightmare Vision](https://github.com/NMVTeam/NightmareVision)
 * [Codename Engine](https://github.com/CodenameCrew/CodenameEngine)
 * [V-Slice](https://github.com/FunkinCrew/funkin)

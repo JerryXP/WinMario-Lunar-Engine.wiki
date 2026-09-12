@@ -26,7 +26,7 @@ It only takes from Another FNF Engine Made in Godot
 3. You need to open the Game First and then, the mods folder will appear
 <img width="929" height="387" alt="{E5202577-B4BC-41BB-8B50-4AE33C8171F9}" src="https://github.com/user-attachments/assets/b38f37ed-3127-40d3-ad17-e40db68e4064" /> <br>
 4. For right now, Idk where does the File Location for the Mod Version (because there is no Custom Mods for this Godot Engine, so... as of right now, you see "bopeebo.json" yeah that's a song now go back to Vs. WinMario & press the Enter Key to open the Menu that looks like this
-<img width="594" height="355" alt="{EA6AFDE3-3626-44C1-A12B-00CD1FF6DF6F}" src="https://github.com/user-attachments/assets/d9e1586d-e776-4687-b193-b715ac06e777" />
+<img width="750" height="450" alt="{EA6AFDE3-3626-44C1-A12B-00CD1FF6DF6F}" src="https://github.com/user-attachments/assets/d9e1586d-e776-4687-b193-b715ac06e777" />
 5. After that, it will reappear and came up with converted version of the Godot's chart, so save in your-mod-folder/data/song-name/ and it saves.
 <br><br>
 Unfortunately, This is dysfunctional but once again, there are no fnf mods for this Godot Engine. But hey, if you did this, thank you for trying.

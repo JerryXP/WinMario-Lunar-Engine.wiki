@@ -43,7 +43,6 @@ This is like the Modified Legacy Psych Engine Version, So it's possibly Easy I g
 But as for a current Directory of a NMV Chart, look for under "assets/songs/song-name/" if you are trying to look for mods folder then instead of "mods" folder it's "content" folder for NMV. <br><br>
 4. Once you Double Left-Click the NMV Chart, You will received the another pop-up, that means, it's converted, so save the file & you will be done.
 <img width="967" height="715" alt="{10053C7F-969B-4185-AF90-99939DB3E609}" src="https://github.com/user-attachments/assets/dba78da1-7f9c-462e-99a7-36831f7236af" />
-###
 
 ### Codename Engine Charts
 1. Select "Codename Engine Charts"

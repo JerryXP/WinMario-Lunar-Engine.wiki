@@ -64,7 +64,7 @@ I don't give a fuck what everyone says "But WM/LXP, there is a built in V-Slice 
 3. 2nd Pop up is looking for V-Slice Metadata. it's under the same directory from last step but this time you need to look for 
 "song-name-metadata"
 <img width="960" height="715" alt="{19B72867-AC66-4CA2-B094-42C67F22E1C0}" src="https://github.com/user-attachments/assets/f8ee82e0-77a9-400d-9ab0-134ab366f44c" /> <br>
-4. You'll see the small pop-up, looking for a Folder, but it means the Chart has been converted so save anywhere you want & be done with it,and after that, it upload the Multiple Files (just difficulties & events, that's it.)
+4. You'll see the small pop-up, looking for a Folder, but it means the Chart has been converted so save anywhere you want & be done with it, and after that, it'll upload the Multiple Files (just difficulties & events, that's it.)
 <img width="418" height="495" alt="{82FE4F41-ABEE-4CBA-9F18-EFE8B78DAF83}" src="https://github.com/user-attachments/assets/f2f40f23-18a0-4031-a924-44f5bdf135ad" />
 
 

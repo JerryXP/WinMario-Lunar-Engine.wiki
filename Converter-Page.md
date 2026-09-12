@@ -32,7 +32,9 @@ It only takes from Another FNF Engine Made in Godot
 Unfortunately, This Godot Chart Converter is dysfunctional, but once again... there are no fnf mods for this Godot Engine. But hey, if you did this, thank you for trying.
 
 ### Nightmare Vision Charts
+
 This is like the Modified Legacy Psych Engine Version, So it's possibly Easy I guess.
+
 1. Select Nightmare-Vision Charts
 <img width="854" height="480" alt="screenshot-2026-09-12-18-15-00" src="https://github.com/user-attachments/assets/e8288a44-c97b-4dd5-8864-697a1900343b" /> <br>
 2. You will have the this pop-up open

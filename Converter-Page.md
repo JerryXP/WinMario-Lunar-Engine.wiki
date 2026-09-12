@@ -21,5 +21,5 @@ Here is the Instructions:
 It only takes from Another FNF Engine Made in Godot
 1. Select "Godot Charts"
 <img width="854" height="480" alt="screenshot-2026-09-12-17-27-05" src="https://github.com/user-attachments/assets/65b48d11-9f0a-44d7-b264-118de2b6c627" />
-2. Before you continue, I want to let you guys know that Godot's Assets are Hidden, which means you can't access them.
+1. Before you continue, I want to let you guys know that Godot's Assets are Hidden, which means you can't access them.
 <img width="742" height="220" alt="{4B667A12-FA68-40D4-9A0C-05E509FD520D}" src="https://github.com/user-attachments/assets/2777e458-ed64-490c-9e45-bc5dcba9df8a" />

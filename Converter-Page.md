@@ -47,4 +47,7 @@ But as for a current Directory of a NMV Chart, look for under "assets/songs/song
 ### Codename Engine Charts
 1. Select "Codename Engine Charts"
 <img width="854" height="480" alt="screenshot-2026-09-12-18-29-39" src="https://github.com/user-attachments/assets/e8430cc7-2ec4-45a0-a964-92aa9d3abd66" />
-2. 
+2. The first pop-up is looking for Codename Engine's Chart so the directory for it is "assets/songs/song-name/charts/" and you will see the Difficulty Names for the charts, so click on it, and you will be done.
+<img width="970" height="711" alt="{F37A9CCE-7768-41C0-87FD-B3FB9C78F5EC}" src="https://github.com/user-attachments/assets/e29b5b10-4c06-4d0b-82f2-5e619cffa964" />
+
+

@@ -22,4 +22,23 @@ It only takes from Another FNF Engine Made in Godot
 1. Select "Godot Charts"
 <img width="854" height="480" alt="screenshot-2026-09-12-17-27-05" src="https://github.com/user-attachments/assets/65b48d11-9f0a-44d7-b264-118de2b6c627" /> <br>
 2. Before you continue, I want to let you guys know that Godot's Assets are Hidden, which means you can't access them.
-<img width="742" height="220" alt="{4B667A12-FA68-40D4-9A0C-05E509FD520D}" src="https://github.com/user-attachments/assets/2777e458-ed64-490c-9e45-bc5dcba9df8a" />
+<img width="742" height="220" alt="{4B667A12-FA68-40D4-9A0C-05E509FD520D}" src="https://github.com/user-attachments/assets/2777e458-ed64-490c-9e45-bc5dcba9df8a" /> <br>
+3. You need to open the Game First and then, the mods folder will appear
+<img width="929" height="387" alt="{E5202577-B4BC-41BB-8B50-4AE33C8171F9}" src="https://github.com/user-attachments/assets/b38f37ed-3127-40d3-ad17-e40db68e4064" /> <br>
+4. For right now, Idk where does the File Location for the Mod Version (because there is no Custom Mods for this Godot Engine, so... as of right now, you see "bopeebo.json" yeah that's a song now go back to Vs. WinMario & press the Enter Key to open the Menu that looks like this
+<img width="1187" height="710" alt="{EA6AFDE3-3626-44C1-A12B-00CD1FF6DF6F}" src="https://github.com/user-attachments/assets/d9e1586d-e776-4687-b193-b715ac06e777" />
+5. After that, it will reappear and came up with converted version of the Godot's chart, so save in your-mod-folder/data/song-name/ and it saves.
+<br>
+Unfortunately, This is dysfunctional but once again, there are no fnf mods for this Godot Engine. But hey, if you did this, thank you for trying.
+### Nightmare Vision Charts
+1. Select Nightmare-Vision Charts
+<img width="854" height="480" alt="screenshot-2026-09-12-18-15-00" src="https://github.com/user-attachments/assets/e8288a44-c97b-4dd5-8864-697a1900343b" />
+2. You will have the this pop-up open
+<img width="645" height="714" alt="{06FE91A5-B19F-48B8-8565-E497925DE502}" src="https://github.com/user-attachments/assets/7b5ef4c3-5a92-459b-a1e8-ac62a85124ec" />
+3. Look for the NMV Chart that you are trying to convert like Vs. Imposter Legacy <br>
+But as for a current Directory of a NMV Chart, look for under "assets/songs/song-name/" if you are trying to look for mods folder then instead of "mods" folder it's "content" folder for NMV. <br>
+4. Once you Double Left-Click the NMV Chart, You will received the another pop-up, that means, it's converted, so save the file & you will be done.
+### Codename Engine Charts
+1. Select "Codename Engine Charts"
+<img width="854" height="480" alt="screenshot-2026-09-12-18-29-39" src="https://github.com/user-attachments/assets/e8430cc7-2ec4-45a0-a964-92aa9d3abd66" /> <br>
+2. 

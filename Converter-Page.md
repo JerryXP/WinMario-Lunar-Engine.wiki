@@ -42,12 +42,21 @@ This is like the Modified Legacy Psych Engine Version, So it's possibly Easy I g
 3. Look for the NMV Chart that you are trying to convert like Vs. Imposter Legacy <br>
 But as for a current Directory of a NMV Chart, look for under "assets/songs/song-name/" if you are trying to look for mods folder then instead of "mods" folder it's "content" folder for NMV. <br><br>
 4. Once you Double Left-Click the NMV Chart, You will received the another pop-up, that means, it's converted, so save the file & you will be done.
+<img width="967" height="715" alt="{10053C7F-969B-4185-AF90-99939DB3E609}" src="https://github.com/user-attachments/assets/dba78da1-7f9c-462e-99a7-36831f7236af" />
 ###
 
 ### Codename Engine Charts
 1. Select "Codename Engine Charts"
 <img width="854" height="480" alt="screenshot-2026-09-12-18-29-39" src="https://github.com/user-attachments/assets/e8430cc7-2ec4-45a0-a964-92aa9d3abd66" /> <br>
 2. The first pop-up is looking for Codename Engine's Chart so the directory for it is "assets/songs/song-name/charts/" and you will see the Difficulty Names for the charts, so click on it, and you will be done.
-<img width="970" height="711" alt="{F37A9CCE-7768-41C0-87FD-B3FB9C78F5EC}" src="https://github.com/user-attachments/assets/e29b5b10-4c06-4d0b-82f2-5e619cffa964" />
+<img width="970" height="711" alt="{F37A9CCE-7768-41C0-87FD-B3FB9C78F5EC}" src="https://github.com/user-attachments/assets/e29b5b10-4c06-4d0b-82f2-5e619cffa964" /> <br>
+3. The second pop-up is looking for a metadata of the Codename Engine's Chart so it's the same directory that I said from Last Step, but this time, it's outside of the charts folder
+<img width="964" height="715" alt="{45DF49E5-7C61-45C4-90B2-797CFFEFC702}" src="https://github.com/user-attachments/assets/d0c9bb01-d60e-4835-95cd-1bb4250de196" /> <br>
+4.The Third & Final Pop-up will appear, but this time, it's a Converted Codename Engine's Chart, so safe anywhere and you will be done with it.
+<img width="966" height="709" alt="{50A3E2A2-699B-44E0-B434-CD4FF971EB7C}" src="https://github.com/user-attachments/assets/09b381ca-526e-4190-a94c-3b04bb48eb21" />
+
+### V-Slice Charts
+
+
 
 

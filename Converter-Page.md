@@ -61,7 +61,7 @@ I don't give a fuck what everyone says "But WM/LXP, there is a built in V-Slice 
 <img width="854" height="480" alt="screenshot-2026-09-12-18-59-03" src="https://github.com/user-attachments/assets/90ad4f35-9d13-4ea1-9b18-e72269e35b78" /> <br>
 2. This is a same thing what I said to Codename Engine. The 1st Pop up is looking for V-Slice Chart. To find it look for it under this directory "assets/data/songs/song-name/song-name-chart"
 <img width="961" height="713" alt="{074A0B80-373D-432F-AEE3-18FD4674AA83}" src="https://github.com/user-attachments/assets/ab3e8dc9-6113-40c9-a7f8-50e4bf4cd47a" /> <br>
-3. 2nd Pop up is looking for V-Slice Metadata. it's under the same directory from last step but this time you need to look for "song-name-meta"
+3. 2nd Pop up is looking for V-Slice Metadata. it's under the same directory from last step but this time you need to look for "song-name-metadata"
 <img width="960" height="715" alt="{19B72867-AC66-4CA2-B094-42C67F22E1C0}" src="https://github.com/user-attachments/assets/f8ee82e0-77a9-400d-9ab0-134ab366f44c" /> <br>
 4. You see the small pop-up, looking for a Folder, but it means the Chart has been converted so save anywhere you want & be done with it,and after that, it upload the Multiple Files (just difficulties & events, that's it.)
 <img width="418" height="495" alt="{82FE4F41-ABEE-4CBA-9F18-EFE8B78DAF83}" src="https://github.com/user-attachments/assets/f2f40f23-18a0-4031-a924-44f5bdf135ad" />

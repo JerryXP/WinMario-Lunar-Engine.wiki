@@ -67,7 +67,51 @@ I don't give a fuck what everyone says "But WM/LXP, there is a built in V-Slice 
 4. You'll see the small pop-up, looking for a Folder, but it means the Chart has been converted so save anywhere you want & be done with it, and after that, it'll upload the Multiple Files (just difficulties & events, that's it.)
 <img width="418" height="495" alt="{82FE4F41-ABEE-4CBA-9F18-EFE8B78DAF83}" src="https://github.com/user-attachments/assets/f2f40f23-18a0-4031-a924-44f5bdf135ad" />
 
-## Stage Converters
+## Character Converters
 It's where... Well... Idk what do I need to say but All I need to say is it's a BG during the Song Level.
-<img width="854" height="480" alt="screenshot-2026-09-13-11-33-44" src="https://github.com/user-attachments/assets/586ab3eb-f48c-45f2-b2eb-e733272be4b4" />
+<img width="854" height="480" alt="screenshot-2026-09-13-11-33-44" src="https://github.com/user-attachments/assets/586ab3eb-f48c-45f2-b2eb-e733272be4b4" /> <br>
 
+but atlas, you will see 4 Options
+* Godot ([ANOTHER FNF ENGINE MADE IN GODOT](https://github.com/TheBigB0ss/Another-FNF-Engine-Made-In-Godot))
+* [Codename Engine](https://github.com/CodenameCrew/CodenameEngine)
+* [V-Slice](https://github.com/FunkinCrew/funkin)
+* [Forever Engine](https://github.com/some-fnf-archives/Forever-Engine-Legacy)
+
+### Godot Characters
+⚠️ THIS IS NOT FUNCTIONAL RIGHT NOW. ( i'm sorry ;( )⚠️
+
+### Codename Engine Characters
+1. Select the Option & press enter
+<img width="854" height="480" alt="screenshot-2026-09-13-11-48-46" src="https://github.com/user-attachments/assets/f6c20dd5-9699-4410-a21f-a4b5ac8f67d3" /> <br>
+
+2. Look for either character data is .xml or .json (the directory is assets/data/characters/your-character.xml"
+<img width="820" height="448" alt="{BF2C8E2F-9DC4-40F0-92B4-40CB98129777}" src="https://github.com/user-attachments/assets/dc8b229c-5515-4dd7-b1a5-5bae8e8e293e" /> <br>
+
+3. After that, save the converted version you want to put.
+<img width="821" height="451" alt="{1AE6F770-664B-47FA-90E0-51354CCEB025}" src="https://github.com/user-attachments/assets/52275534-7a4d-405f-bde3-7cb11836fe5e" />
+<br>
+<br>
+Now if it's after you're done converted your codename engine character, here is a thing... <br>
+if the Codename Engine Character Type is Player, Edit your character in Character Editor State, and Checked out "Playable Character", if it looks "_inverted_", then checked out "Flip X", and then Safe. <br>
+<br>
+
+### V-Slice Characters
+1.  Select V-Slice Characters & Press Enter
+<img width="854" height="480" alt="screenshot-2026-09-13-11-58-59" src="https://github.com/user-attachments/assets/ead8fcec-5762-4c4a-a949-3c2cdd9bb2ca" /> <br>
+2. Look for your V-Slice Character that you're trying to convert. (directory: "assets/data/characters/your-character.json"
+<img width="822" height="448" alt="{CBD84822-D0A1-4D15-9685-C14B23E3BF30}" src="https://github.com/user-attachments/assets/ac677a87-3d78-4e73-90fe-868959692798" /> <br>
+3. Safe your Converted V-Slice Character anywhere and done.
+<img width="824" height="455" alt="{25117BF0-0B4F-45F0-94E1-88A503713034}" src="https://github.com/user-attachments/assets/c987a23c-278b-42e2-b522-7a94d71b0d3f" />
+<br>
+<br>
+Again, go to the Character Editor State to adjust stuff. Again, If it's Player, Checked out Playable Character, & if it looks Inverted, Checked out Flip X.
+<br>
+
+### Forever Engine Characters
+⚠️ THE CHRACTER DATAS FOR FOREVER ENGINE ARE IN SOURCE CODE. ⚠️
+
+## Stage Converters
+Let me speedrun this... Ok?
+
+Codename Engine -> Find the Codename Stage under "assets/data/stages/stage.xml" then after that, safe it. <br>
+V-Slice -> Find the V-Slice Stage under "assets/data/stages/stage.json" then after that, safe it. <br>

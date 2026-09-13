@@ -67,6 +67,7 @@ I don't give a fuck what everyone says "But WM/LXP, there is a built in V-Slice 
 4. You'll see the small pop-up, looking for a Folder, but it means the Chart has been converted so save anywhere you want & be done with it, and after that, it'll upload the Multiple Files (just difficulties & events, that's it.)
 <img width="418" height="495" alt="{82FE4F41-ABEE-4CBA-9F18-EFE8B78DAF83}" src="https://github.com/user-attachments/assets/f2f40f23-18a0-4031-a924-44f5bdf135ad" />
 
-
-
+## Stage Converters
+It's where... Well... Idk what do I need to say but All I need to say is it's a BG during the Song Level.
+<img width="854" height="480" alt="screenshot-2026-09-13-11-33-44" src="https://github.com/user-attachments/assets/586ab3eb-f48c-45f2-b2eb-e733272be4b4" />
 

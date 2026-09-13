@@ -113,5 +113,5 @@ Again, go to the Character Editor State to adjust stuff. Again, If it's Player, 
 ## Stage Converters
 Let me speedrun this... Ok?
 
-Codename Engine -> Find the Codename Stage under "assets/data/stages/stage.xml" then after that, safe it. <br>
+Codename Engine -> Find the CNE Stage under "assets/data/stages/stage.xml" then after that, safe it. <br>
 V-Slice -> Find the V-Slice Stage under "assets/data/stages/stage.json" then after that, safe it. <br>

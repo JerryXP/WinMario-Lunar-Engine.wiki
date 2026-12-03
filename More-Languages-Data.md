@@ -108,7 +108,7 @@ Here is more Text Language Data! <br>
 
 ==========================
 
-// Mobile Options<br>
+// Mobile Options (UNUSED)<br>
 `setting_hitbox_layout`<br>
 `setting_mobile_controls_opacity`<br>
 `setting_allow_phone_screensaver`<br>

@@ -1,8 +1,6 @@
-## Here is more Text Language Data! <br>
+# Here is more Text Language Data!
 
-=====================================
-
-// Gameplay Settings<br>
+## Gameplay Settings<br>
 `setting_crazy___(marvelous__)_hit_window`<br>
 `setting_cool__(sick_)_hit_window`<br>
 `setting_ok_(bad)_hit_window`<br>

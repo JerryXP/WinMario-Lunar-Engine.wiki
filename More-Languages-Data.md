@@ -13,7 +13,7 @@
 `description_pop_up_score`<br>
 `description_vibrations`<br>
 
-// Visuals Settings<br>
+## Visuals Settings
 `setting_hold_skins_`<br>
 `description_hold_skins_`<br>
 
@@ -23,9 +23,7 @@
 `setting_fps_rework`<br>
 `description_fps_rework`<br>
 
-=========================
-
-// V-Slice Options<br>
+## V-Slice Options<br>
 `setting_naughtyness`<br>
 `setting_smooth_health_bar`<br>
 `setting_special_freeplay_cards`<br>

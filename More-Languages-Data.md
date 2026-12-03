@@ -32,9 +32,7 @@
 `description_smooth_health_bar`<br>
 `description_special_freeplay_cards`<br>
 
-=======================
-
-// P-Slice Options<br>
+## P-Slice Options
 `setting_freeplay_dynamic_coloring`<br>
 `setting_logging_type`<br>
 `setting_force__new__tag`<br>
@@ -47,9 +45,7 @@
 `description_multithreaded_caching`<br>
 `description_strict_loading_screen`<br>
 
-==========================
-
-// Lunar Engine<br>
+## Lunar Engine
 `setting_combo_sprite_here`<br>
 `setting_combo_number_here`<br>
 `setting_combo_rating_here`<br>
@@ -102,9 +98,7 @@
 `description_time_format`<br>
 `description_show_watermark`<br>
 
-==========================
-
-// Mobile Options (UNUSED)<br>
+## Mobile Options (UNUSED)
 `setting_hitbox_layout`<br>
 `setting_mobile_controls_opacity`<br>
 `setting_allow_phone_screensaver`<br>

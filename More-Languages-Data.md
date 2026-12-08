@@ -98,7 +98,17 @@
 `description_time_format`<br>
 `description_show_watermark`<br>
 
+## Extra Keys Settings<br>
+`options_extra_keys`<br><br>
+
+`extra_keys_title`<br>
+`extra_keys_count`<br>
+`extra_keys_waiting`<br>
+`extra_keys_hint`<br>
+
 ## Mobile Options (UNUSED)
+`options_mobile_options`<br><br>
+
 `setting_hitbox_layout`<br>
 `setting_mobile_controls_opacity`<br>
 `setting_allow_phone_screensaver`<br>

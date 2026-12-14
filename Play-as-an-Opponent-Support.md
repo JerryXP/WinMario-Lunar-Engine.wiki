@@ -3,6 +3,6 @@ but, there are changes you need to make for Play as the Opponent Changer. <br>
 <br>
 If there is any Custom Notetypes script (Lua & Haxe) that has a same function or similar to Hurt Note. <br>
 Please change `mustPress` to `playable` if you are planning to add the Play as the Opponent support. <br>
-Otherwise, It will count also count as the Normal Note which it will confused the Players. <br>
+Otherwise, It will also count as the Normal Note which it will confused the Players. <br>
 <br>
 Here is the Lua Script API for it: `playAsOpponent`

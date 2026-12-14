@@ -10,3 +10,6 @@ Here is the Lua Script API for it: `playAsOpponent`
 <br>
 # Extra Keys
 This is too advanced for me to explain it but the API for that is `keyCount`
+# Lunar Engine Version
+I added it because I am sick and tired of updating the versions for Kade type Watermark so I added this in.<br>
+`versionLE`

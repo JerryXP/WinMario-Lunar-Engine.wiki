@@ -1,12 +1,94 @@
 # Here is more Text Language Data!
 
-## Gameplay Settings<br>
-`setting_crazy___(marvelous__)_hit_window`<br>
-`setting_cool__(sick_)_hit_window`<br>
-`setting_ok_(bad)_hit_window`<br>
-`setting_pop_up_score`<br>
-`setting_vibrations`<br>
+## PlayState<br>
 
+### Bot Play
+Instead of using `botplay` use `bot_mode`
+
+### Ratings
+#### WinMario (Legacy)
+##### Rating Names
+`rating_winmarioLegacy_vomit_` <br>
+`rating_winmarioLegacy_terrible_` <br>
+`rating_winmarioLegacy_awful_` <br>
+`rating_winmarioLegacy_bad_` <br>
+`rating_winmarioLegacy_okay_` <br>
+`rating_winmarioLegacy_amazing` <br>
+`rating_winmarioLegacy_fantastic` <br>
+`rating_winmarioLegacy_crazy_` <br>
+`rating_winmarioLegacy_very_crazy__` <br>
+
+#### Green Engine
+`rating_green_get_good_` <br>
+`rating_green_too_bad` <br>
+`rating_green_bad` <br>
+`rating_green____` ("..." ; the `backend.Language` does not allow Periods.) <br>
+`rating_green_69` <br>
+`rating_green_funny` <br>
+`rating_green_getting_good` <br>
+`rating_green_almost` <br>
+`rating_green_wow_` <br>
+`rating_green_green__` <br>
+
+#### Psych Plus
+##### Most of them is from Psych until the Last One.
+`rating_plus_you_suck` <br>
+`rating_plus_shit` <br>
+`rating_plus_bad` <br>
+`rating_plus_bruh` <br>
+`rating_plus_meh` <br>
+`rating_plus_nice` <br>
+`rating_plus_good` <br>
+`rating_plus_great` <br>
+`rating_plus_sick` <br>
+`rating_plus_flawless` <br>
+
+### getRatingStuff (UNUSED)
+`rating_you_suck`<br>
+`rating_shit`<br>
+`rating_bad`<br>
+`rating_meh`<br>
+`rating_nice`<br>
+`rating_good`<br>
+`rating_great`<br>
+`rating_sick`<br>
+`rating_flawless`<br>
+
+### Score Texts
+Coming Soon
+
+## Main Menu State (V1.5)<br>
+`story_button`<br>
+`freeplay_button`<br>
+`options_button`<br>
+`extras_button`<br>
+`credits_button`<br>
+`extras_scroll`<br>
+
+## Gallery State (V1.5)<br>
+`discord_gallery`<br>
+`gallery_title`<br>
+`gallery_hint`<br>
+`gallery_save`<br>
+`gallery_empty`<br>
+`gallery_empty_info`<br>
+`gallery_unknown_creator`<br>
+
+## Achievements Menu State (V1.5)<br>
+`discord_achievements`<br>
+`discord_achievements_count`<br>
+`achievements_hint`<br>
+`achievements_title`<br>
+`achievements_count`<br>
+`achievements_secrets`<br>
+`achievements_none`<br>
+`achievements_unlocked`<br>
+`achievements_locked`<br>
+`achievements_mod`<br>
+`achievements_count`<br>
+`reset_achievement`<br>
+
+## Gameplay Settings<br>
 `description_crazy___(marvelous__)_hit_window`<br>
 `description_cool__(sick_)_hit_window`<br>
 `description_ok_(bad)_hit_window`<br>

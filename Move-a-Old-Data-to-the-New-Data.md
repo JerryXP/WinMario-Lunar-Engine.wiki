@@ -9,4 +9,7 @@ Windows: `C:\Users\<username>\AppData\Roaming\Lunar (Lunar Engine)\PsychEngine\f
 macOS: `/Users/<username>/Library/Application Support/Lunar (Lunar Engine)/PsychEngine/funkin.sol` <br>
 Linux: `/home/<username>/.local/share/Lunar (Lunar Engine)/PsychEngine/funkin.sol` <br><br>
 It's ok if you want to bring other stuff from Old Data into the New One.<br>
-You may bring your Data from Psych, P-Slice, Vs. WinMario (V3.4 or less)  and other Psych & P-Slice Forks but it's not recommended.
+You may bring your Data from Psych, P-Slice, Vs. WinMario (V3.4 or less)  and other Psych & P-Slice Forks but it's not recommended.<br><br>
+
+_Note: The reason why I add a Tag (LE) next to mine is because since it was built on Vs. WinMario V3.3/3.4, it got confused with the Engine and My Custom Mod, that's why it's there. If I leave the (LE) tag, It will end up using Vs. WinMario's.<br>
+Note 2: The Old Data Companies name "Lunar (Lunar Engine)" was typed by accident. Not the Tag, The Company. it's supposed to say "WinMario" not "Lunar". But again... sorry about that._

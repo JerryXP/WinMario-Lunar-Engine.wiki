@@ -1,4 +1,4 @@
-Hey, so as of V1.5, The Data has officially restarted. So that means your Data is now lost, but It will not if you Move you Data through the Application Data. <br>
+Hey, so as of V1.5, The Data has officially restarted. So that means your Data is now lost, but It will not if you Move your Data through the Application Data. <br>
 You just need to dive in to the Games core in this file direction:<br>
 <br> This is the New V1.5+ of Lunar Engine <br>
 Windows: `C:\Users\<username>\AppData\Roaming\WinMario (LE)\LunarEngine\funkin.sol` <br>

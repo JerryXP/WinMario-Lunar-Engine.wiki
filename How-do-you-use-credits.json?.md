@@ -18,7 +18,7 @@ but sadly, idk how does that work.<br>
 Add many people you want or need<br><br>
 
 
-///// UNDER CIRCUIT PEOPLE CATEGORY \\\\\ <br>
+**UNDER CIRCUIT PEOPLE CATEGORY**<br>
 `"name": ""`<br>
 What is your Name or Username?<br>
 

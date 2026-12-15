@@ -14,3 +14,4 @@ Here is the difference between my Engine and P-Slice. <br>
 - Title State has a '_light_' Overhaul (and it has Rainbow BG when it's August 28.)
 - The Backups Folder, Stage Editor, and Note Splash Editor is fixed.
 - New Music, New Assets, New Shit.
+- It has credits.json but .txt can also wotk too if you prefer that instead.

@@ -50,4 +50,4 @@ the BG recommended pixels is always 1280 x 720<br>
 same directory in Icons.<br>
 
 Here is the template if you still don't know what to do
-[settings.json](https://github.com/JerryXP/WinMario-Lunar-Engine/blob/dev/docs/credits_template.json)
+[settings.json](https://github.com/JerryXP/WinMario-Lunar-Engine/dev/docs/credits_template.json)

@@ -73,6 +73,7 @@
 ## Code
 **MrpoloOfficial** - Intro & Outro Video States (edit by me) <br>
 **Lenin Anonimo** - For Using Several of their Code <br>
+**AweSomeJack** - Using their Few Codes <br>
 **Timeless** - Use the Code for Note Events (in title state) & Custom Crash Handler + Fixed Russian Translation <br>
 **Lucas-Sanches** - For using the code for Converters State (& Legacy Converters State) <br>
 **TBar09** - For hxWindowColorMode Libary <br>
